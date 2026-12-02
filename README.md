@@ -5,7 +5,7 @@ Play online: https://mecidan-design.github.io/Shmackular-fantabular/
 
 One self-contained `index.html`: it also works offline with a double click.
 
-Copyright Prof Dan M. Mecikovsky
+Created by Prof. Dan Mecikovsky
 
 ## Phones and tablets
 
